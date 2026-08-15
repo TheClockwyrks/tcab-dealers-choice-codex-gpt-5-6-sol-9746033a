@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Heartline 88</title><link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div class="grain"></div>
+<header>
+  <div class="brand"><span class="antenna">◈</span><div><h1>HEARTLINE <b>88</b></h1><small>PIRATE RADIO · ONE NIGHT ONLY</small></div></div>
+  <div class="meters"><div><span>RATING</span><strong id="rating">0</strong></div><div><span>HEAT</span><strong id="heat">0/10</strong></div><button id="sound" aria-label="Toggle sound">♫</button><button id="help" aria-label="How to play">?</button></div>
+</header>
+<main>
+  <section class="studio">
+    <div class="city"><div class="moon"></div><div class="skyline"></div><div class="signal s1"></div><div class="signal s2"></div><div class="signal s3"></div></div>
+    <div class="shiftbar"><div><span id="shiftLabel">SHIFT 1 / 6</span><h2 id="shiftTitle">Choose tonight's caller</h2></div><div class="onair"><i></i> ON AIR</div></div>
+    <div id="callerZone" class="callers"></div>
+    <div id="program" class="program hidden"></div>
+    <div id="message" class="message">Pick one call to take. Their request becomes tonight's scoring rule.</div>
+  </section>
+  <section class="console">
+    <div class="consoleTop"><div><span>RECORD CRATE</span><b id="deckCount">12 LEFT</b></div><button id="discard" disabled>↻ SKIP ONE</button></div>
+    <div id="hand" class="hand"></div>
+    <button id="broadcast" class="broadcast" disabled>BROADCAST THE SET <span>▶</span></button>
+  </section>
+</main>
+<div id="toast"></div>
+<div id="modal" class="modal open"><div class="sheet">
+  <button class="close" id="closeHelp">×</button><div class="eyebrow">MIDNIGHT TRANSMISSION</div><h2>Keep the city listening.</h2>
+  <p>You are the last pirate DJ in a sleeping neon city. Across six shifts, assemble four-card broadcasts and chase a legendary <b>100 rating</b>—without letting Authority heat reach 10.</p>
+  <div class="how"><div><b>1</b><span><strong>Take a call</strong>Choose one of two listeners. Their request shapes the shift.</span></div><div><b>2</b><span><strong>Build the set</strong>Click a record, then an empty broadcast slot. Same-wave neighbors make +2 Harmony.</span></div><div><b>3</b><span><strong>Read the sleeve</strong>Every record has an aftereffect. Order matters. You may skip one card each shift.</span></div></div>
+  <p class="tip">Power raises rating. Set Heat above 4 attracts the Authority. Hit 100 by dawn to save the station.</p><button class="primary" id="start">TAKE THE MICROPHONE</button>
+</div></div>
+<div id="end" class="modal"><div class="sheet ending"><div class="vinyl">88</div><div class="eyebrow" id="endEyebrow">DAWN REPORT</div><h2 id="endTitle">The city heard you.</h2><p id="endText"></p><div class="finalScore"><span>FINAL RATING</span><b id="finalRating">0</b></div><button class="primary" id="again">PLAY ANOTHER NIGHT</button></div></div>
+<audio id="music" src="./assets/nightshift.wav" loop></audio>
+<script type="module" src="./game.js"></script>
+</body></html>
